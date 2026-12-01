@@ -2,6 +2,12 @@
 
 A new website is scraped automatically every morning. Newest first.
 
+## 02 Dec 2026: Laptop Store (30 records)
+
+[Data (CSV)](2026-12-02_laptops/data.csv) · [Caption](2026-12-02_laptops/caption.txt)
+
+![Laptop Store](2026-12-02_laptops/post.png)
+
 ## 01 Dec 2026: Famous Quotes (JavaScript site) (50 records)
 
 [Data (CSV)](2026-12-01_quotes_js/data.csv) · [Caption](2026-12-01_quotes_js/caption.txt)
