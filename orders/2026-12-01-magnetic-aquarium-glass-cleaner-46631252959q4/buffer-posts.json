@@ -1,0 +1,47 @@
+{
+  "mode": "post",
+  "posts": [
+    {
+      "service": "instagram",
+      "channel_id": "6aeb7b62e29c69a1716125e8",
+      "channel_name": "solvixpetshelf",
+      "post_id": "6b0ea7ad99f46b76d690ec92",
+      "asset_count": 1,
+      "status": "scheduled",
+      "asset": "image: https://raw.githubusercontent.com/vincent001100/web-scraper/pet-shelf-media/orders/2026-12-01-magnetic-aquarium-glass-cleaner-46631252959q4/post.jpg",
+      "due_at": "2026-12-02T11:30:00.000Z"
+    },
+    {
+      "service": "facebook",
+      "channel_id": "6aeb79fde29c69a171610133",
+      "channel_name": "Solvix Pet Shelf",
+      "post_id": "6b0ea7ad8d6489daf865622d",
+      "asset_count": 1,
+      "status": "scheduled",
+      "asset": "image: https://raw.githubusercontent.com/vincent001100/web-scraper/pet-shelf-media/orders/2026-12-01-magnetic-aquarium-glass-cleaner-46631252959q4/post.jpg",
+      "due_at": "2026-12-02T11:30:00.000Z"
+    },
+    {
+      "service": "tiktok",
+      "channel_id": "6aeb7bc0e29c69a171612d42",
+      "channel_name": "solvixpetshelf",
+      "post_id": "6b0ea7ae43c6b67a312f8ede",
+      "asset_count": 1,
+      "status": "scheduled",
+      "asset": "video: https://raw.githubusercontent.com/vincent001100/web-scraper/pet-shelf-media/orders/2026-12-01-magnetic-aquarium-glass-cleaner-46631252959q4/tiktok.mp4",
+      "due_at": "2026-12-02T11:30:00.000Z"
+    },
+    {
+      "service": "pinterest",
+      "channel_id": "6af463df62b70b94b0f48544",
+      "channel_name": "solvixpetsupplies",
+      "post_id": "6b0ea7aee243e5b62b6a9c7d",
+      "board": "Bird & Aquarium Essentials",
+      "board_service_id": "229683718435408354",
+      "asset_count": 1,
+      "status": "scheduled",
+      "asset": "image: https://raw.githubusercontent.com/vincent001100/web-scraper/pet-shelf-media/orders/2026-12-01-magnetic-aquarium-glass-cleaner-46631252959q4/post.jpg",
+      "due_at": "2026-12-02T11:30:00.000Z"
+    }
+  ]
+}
