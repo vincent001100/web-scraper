@@ -1,0 +1,47 @@
+{
+  "mode": "post",
+  "posts": [
+    {
+      "service": "instagram",
+      "channel_id": "6aeb7b62e29c69a1716125e8",
+      "channel_name": "solvixpetshelf",
+      "post_id": "6b0ea79192f6b6c6c65d9aea",
+      "asset_count": 1,
+      "status": "scheduled",
+      "asset": "video: https://raw.githubusercontent.com/vincent001100/web-scraper/pet-shelf-media/orders/2026-12-01-light-up-dog-collar-for-46631252959q2/video.mp4",
+      "due_at": "2026-12-01T18:30:00.000Z"
+    },
+    {
+      "service": "facebook",
+      "channel_id": "6aeb79fde29c69a171610133",
+      "channel_name": "Solvix Pet Shelf",
+      "post_id": "6b0ea79192f6b6c6c65d9b2f",
+      "asset_count": 1,
+      "status": "scheduled",
+      "asset": "video: https://raw.githubusercontent.com/vincent001100/web-scraper/pet-shelf-media/orders/2026-12-01-light-up-dog-collar-for-46631252959q2/video.mp4",
+      "due_at": "2026-12-01T18:30:00.000Z"
+    },
+    {
+      "service": "tiktok",
+      "channel_id": "6aeb7bc0e29c69a171612d42",
+      "channel_name": "solvixpetshelf",
+      "post_id": "6b0ea7925aac232d6824d413",
+      "asset_count": 1,
+      "status": "scheduled",
+      "asset": "video: https://raw.githubusercontent.com/vincent001100/web-scraper/pet-shelf-media/orders/2026-12-01-light-up-dog-collar-for-46631252959q2/video.mp4",
+      "due_at": "2026-12-01T18:30:00.000Z"
+    },
+    {
+      "service": "pinterest",
+      "channel_id": "6af463df62b70b94b0f48544",
+      "channel_name": "solvixpetsupplies",
+      "post_id": "6b0ea792e243e5b62b6a91a2",
+      "board": "Dog Walking Essentials",
+      "board_service_id": "229683718435407934",
+      "asset_count": 1,
+      "status": "scheduled",
+      "asset": "image: https://raw.githubusercontent.com/vincent001100/web-scraper/pet-shelf-media/orders/2026-12-01-light-up-dog-collar-for-46631252959q2/post.jpg",
+      "due_at": "2026-12-01T18:30:00.000Z"
+    }
+  ]
+}
