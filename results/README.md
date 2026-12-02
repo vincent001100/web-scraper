@@ -2,6 +2,12 @@
 
 A new website is scraped automatically every morning. Newest first.
 
+## 03 Dec 2026: Phone Store (9 records)
+
+[Data (CSV)](2026-12-03_phones/data.csv) · [Caption](2026-12-03_phones/caption.txt)
+
+![Phone Store](2026-12-03_phones/post.png)
+
 ## 02 Dec 2026: Laptop Store (30 records)
 
 [Data (CSV)](2026-12-02_laptops/data.csv) · [Caption](2026-12-02_laptops/caption.txt)
