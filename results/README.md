@@ -2,6 +2,12 @@
 
 A new website is scraped automatically every morning. Newest first.
 
+## 04 Dec 2026: Hockey Team Stats (125 records)
+
+[Data (CSV)](2026-12-04_hockey/data.csv) · [Caption](2026-12-04_hockey/caption.txt)
+
+![Hockey Team Stats](2026-12-04_hockey/post.png)
+
 ## 03 Dec 2026: Phone Store (9 records)
 
 [Data (CSV)](2026-12-03_phones/data.csv) · [Caption](2026-12-03_phones/caption.txt)
