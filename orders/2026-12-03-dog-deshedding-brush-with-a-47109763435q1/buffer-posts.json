@@ -41,7 +41,8 @@
       "asset_count": 1,
       "status": "scheduled",
       "asset": "image: https://raw.githubusercontent.com/vincent001100/web-scraper/pet-shelf-media/orders/2026-12-03-dog-deshedding-brush-with-a-47109763435q1/post.jpg",
-      "due_at": "2026-12-04T18:30:00.000Z"
+      "due_at": "2026-12-04T18:30:00.000Z",
+      "pin_result": "sent"
     }
   ]
 }
