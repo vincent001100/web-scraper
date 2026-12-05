@@ -2,6 +2,12 @@
 
 A new website is scraped automatically every morning. Newest first.
 
+## 05 Dec 2026: Job Listings (100 records)
+
+[Data (CSV)](2026-12-05_jobs/data.csv) · [Caption](2026-12-05_jobs/caption.txt)
+
+![Job Listings](2026-12-05_jobs/post.png)
+
 ## 04 Dec 2026: Hockey Team Stats (125 records)
 
 [Data (CSV)](2026-12-04_hockey/data.csv) · [Caption](2026-12-04_hockey/caption.txt)
