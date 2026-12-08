@@ -2,6 +2,12 @@
 
 A new website is scraped automatically every morning. Newest first.
 
+## 09 Dec 2026: Phone Store (9 records)
+
+[Data (CSV)](2026-12-09_phones/data.csv) · [Caption](2026-12-09_phones/caption.txt)
+
+![Phone Store](2026-12-09_phones/post.png)
+
 ## 08 Dec 2026: Famous Quotes (50 records)
 
 [Data (CSV)](2026-12-08_quotes/data.csv) · [Caption](2026-12-08_quotes/caption.txt)
