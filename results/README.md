@@ -2,6 +2,12 @@
 
 A new website is scraped automatically every morning. Newest first.
 
+## 10 Dec 2026: Job Listings (100 records)
+
+[Data (CSV)](2026-12-10_jobs/data.csv) · [Caption](2026-12-10_jobs/caption.txt)
+
+![Job Listings](2026-12-10_jobs/post.png)
+
 ## 09 Dec 2026: Phone Store (9 records)
 
 [Data (CSV)](2026-12-09_phones/data.csv) · [Caption](2026-12-09_phones/caption.txt)
