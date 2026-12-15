@@ -2,6 +2,12 @@
 
 A new website is scraped automatically every morning. Newest first.
 
+## 16 Dec 2026: Famous Quotes (50 records)
+
+[Data (CSV)](2026-12-16_quotes/data.csv) · [Caption](2026-12-16_quotes/caption.txt)
+
+![Famous Quotes](2026-12-16_quotes/post.png)
+
 ## 15 Dec 2026: Hockey Team Stats (125 records)
 
 [Data (CSV)](2026-12-15_hockey/data.csv) · [Caption](2026-12-15_hockey/caption.txt)
