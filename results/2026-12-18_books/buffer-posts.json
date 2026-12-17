@@ -1,0 +1,26 @@
+{
+  "post_date": "2026-12-18",
+  "mode": "customScheduled",
+  "due_at": "2026-12-18T06:00:00.000Z",
+  "created_at": "2026-12-17T22:07:29+00:00",
+  "posts": [
+    {
+      "service": "instagram",
+      "channel_id": "6ae9def0e29c69a1714a5301",
+      "channel_name": "solvix0",
+      "post_id": "6b245d2151188606e6f6851d"
+    },
+    {
+      "service": "facebook",
+      "channel_id": "6ae9de2fe29c69a1714a4928",
+      "channel_name": "Solvix",
+      "post_id": "6b245d21c0c7ba1de15b4637"
+    },
+    {
+      "service": "tiktok",
+      "channel_id": "6ae330e42f1f5ed6480d521a",
+      "channel_name": "solvix32",
+      "post_id": "6b245d211944729d888e2a06"
+    }
+  ]
+}
