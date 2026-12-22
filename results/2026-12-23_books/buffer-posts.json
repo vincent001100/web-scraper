@@ -1,0 +1,20 @@
+{
+  "post_date": "2026-12-23",
+  "mode": "customScheduled",
+  "due_at": "2026-12-23T06:00:00.000Z",
+  "created_at": "2026-12-22T23:09:22+00:00",
+  "posts": [
+    {
+      "service": "instagram",
+      "channel_id": "6ae9def0e29c69a1714a5301",
+      "channel_name": "solvix0",
+      "post_id": "6b2b0322c966e5f43cec7803"
+    },
+    {
+      "service": "tiktok",
+      "channel_id": "6ae330e42f1f5ed6480d521a",
+      "channel_name": "solvix32",
+      "post_id": "6b2b0322c966e5f43cec7805"
+    }
+  ]
+}
