@@ -2,6 +2,12 @@
 
 A new website is scraped automatically every morning. Newest first.
 
+## 23 Dec 2026: Online Bookstore (100 records)
+
+[Data (CSV)](2026-12-23_books/data.csv) · [Caption](2026-12-23_books/caption.txt)
+
+![Online Bookstore](2026-12-23_books/post.png)
+
 ## 22 Dec 2026: Hockey Team Stats (125 records)
 
 [Data (CSV)](2026-12-22_hockey/data.csv) · [Caption](2026-12-22_hockey/caption.txt)
