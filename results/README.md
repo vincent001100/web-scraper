@@ -2,6 +2,12 @@
 
 A new website is scraped automatically every morning. Newest first.
 
+## 24 Dec 2026: Countries of the World (250 records)
+
+[Data (CSV)](2026-12-24_countries/data.csv) · [Caption](2026-12-24_countries/caption.txt)
+
+![Countries of the World](2026-12-24_countries/post.png)
+
 ## 23 Dec 2026: Online Bookstore (100 records)
 
 [Data (CSV)](2026-12-23_books/data.csv) · [Caption](2026-12-23_books/caption.txt)
