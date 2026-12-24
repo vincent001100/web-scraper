@@ -2,6 +2,12 @@
 
 A new website is scraped automatically every morning. Newest first.
 
+## 25 Dec 2026: Famous Quotes (50 records)
+
+[Data (CSV)](2026-12-25_quotes/data.csv) · [Caption](2026-12-25_quotes/caption.txt)
+
+![Famous Quotes](2026-12-25_quotes/post.png)
+
 ## 24 Dec 2026: Countries of the World (250 records)
 
 [Data (CSV)](2026-12-24_countries/data.csv) · [Caption](2026-12-24_countries/caption.txt)
