@@ -2,6 +2,12 @@
 
 A new website is scraped automatically every morning. Newest first.
 
+## 29 Dec 2026: Hockey Team Stats (125 records)
+
+[Data (CSV)](2026-12-29_hockey/data.csv) · [Caption](2026-12-29_hockey/caption.txt)
+
+![Hockey Team Stats](2026-12-29_hockey/post.png)
+
 ## 28 Dec 2026: Tablet Store (21 records)
 
 [Data (CSV)](2026-12-28_tablets/data.csv) · [Caption](2026-12-28_tablets/caption.txt)
