@@ -2,6 +2,12 @@
 
 A new website is scraped automatically every morning. Newest first.
 
+## 02 Jan 2027: Famous Quotes (50 records)
+
+[Data (CSV)](2027-01-02_quotes/data.csv) · [Caption](2027-01-02_quotes/caption.txt)
+
+![Famous Quotes](2027-01-02_quotes/post.png)
+
 ## 01 Jan 2027: Famous Quotes (50 records)
 
 [Data (CSV)](2027-01-01_quotes/data.csv) · [Caption](2027-01-01_quotes/caption.txt)
